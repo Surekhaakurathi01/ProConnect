@@ -1,0 +1,13 @@
+{
+  "name": "proconnect-fullstack",
+  "private": true,
+  "version": "1.0.0",
+  "description": "ProConnect full-stack project with separate frontend (React + Vite) and backend (Spring Boot + JPA + H2)",
+  "scripts": {
+    "install:frontend": "npm --prefix frontend install",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "build:backend": "mvn -f backend/pom.xml -DskipTests package",
+    "start:backend": "java -jar backend/target/proconnect-backend-1.0.0.jar"
+  }
+}
